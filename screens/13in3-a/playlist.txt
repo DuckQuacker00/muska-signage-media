@@ -15,3 +15,4 @@ muska-school-discount-2b.bin | 5 |  |  | *
 muska-events-7b.bin | 10 |  |  | *
 muska-tiffin-7c.bin | 10 |  |  | *
 muska-welcome-4a.bin | 5 |  |  | *
+new.bin | 10 |  |  | *
